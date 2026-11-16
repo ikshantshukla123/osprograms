@@ -1,4 +1,5 @@
 Mentorship | Linux Foundation Documentation
+Skip to content
 ⌘
 Ctrl
 k
@@ -59,7 +60,7 @@ Manage your Profile
 Next
 Standards of Excellence
 Last updated
-6 months ago
+7 months ago
 Was this helpful?
 How to Participate
 How does the program work?
