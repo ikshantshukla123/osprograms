@@ -1,4 +1,9 @@
 Mentorship | Linux Foundation Documentation
+For the complete documentation index, see
+llms.txt
+. Markdown versions of documentation pages are available by appending
+.md
+to page URLs.
 Skip to content
 ⌘
 Ctrl
@@ -29,11 +34,6 @@ LFX Drive
 Member Enrollment
 Powered by GitBook
 On this page
-For the complete documentation index, see
-llms.txt
-. This page is also available as
-Markdown
-.
 Copy
 On this page
 Mentorship
