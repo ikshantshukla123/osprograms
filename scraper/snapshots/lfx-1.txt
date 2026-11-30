@@ -17,18 +17,6 @@ Organization Dashboard
 Security
 EasyCLA
 Mentorship
-Standards of Excellence
-Program Schedule & Timelines
-Platform Overview
-Administrators
-Mentees
-Mentors
-Mentee Stipends
-Mentee Guide
-Mentor Guide
-Mentorship FAQs
-Mentorship - Get Help
-Crowdfunding
 Linux Foundation Individual Supporter Program
 LFX Drive
 Member Enrollment
@@ -37,31 +25,16 @@ On this page
 Copy
 On this page
 Mentorship
-Mentorship makes pairing promising open-source talent with experienced mentors easier than ever. A mentorship program is a structured relationship between a mentor and a mentee, aimed at helping the mentee achieve their personal or professional goals. Invest in building a more robust and diverse community of qualified developers and engineers.
-The main goal of a mentorship program is to transfer knowledge, skills, and experience from the mentor to the mentee to help the mentee grow and develop in their personal and professional lives.
-How to Participate
-You can participate in the Linux Foundation Mentorship program as a program administrator, a mentor, or a mentee.
-Program Administrator
-: As a program administrator, you will
-enroll in a mentorship program
-on the platform and act as a single point of contact for mentors, mentees, and the Linux Foundation's HR and finance teams. Specifically, you collaborate with mentors during the application review process and work closely with The Linux Foundation's HR and finance teams to oversee the mentee acceptance process and stipend payments.
-Mentor
-: Mentors volunteer their time to work with mentees during the mentorship program. You will need to
-create a mentor profile
-on the Mentorship platform before requesting to be a mentor for the Linux Foundation Mentorship program.
-Mentee
-: Mentees
-need to create a mentee
-profile to apply to The Linux Foundation's mentorship programs. As a mentee, you will have the opportunity to contribute to an open-source project while working under the guidance of an experienced mentor who's an active contributor to the project and open-source community.
-How does the program work?
-First, a program administrator enrolls a mentorship program. Then, mentors and mentees participate, as shown in the following high-level diagram:
+The LFX Mentorship guides have moved. The pages that used to be here described the previous Mentorship site, which was replaced on October 27, 2026.
+mentorship.linuxfoundation.org/docs
+covers finding programs, the mentee and mentor directories, applying, enrolling a program, and stipends.
+app.lfx.dev/docs/mentorship
+covers working in LFX Self Serve: your mentee or mentor profile, applications, tasks, and running a program as a Program Admin.
 Previous
 Manage your Profile
 Next
-Standards of Excellence
+Linux Foundation Individual Supporter Program
 Last updated
-7 months ago
+5 days ago
 Was this helpful?
-How to Participate
-How does the program work?
 Was this helpful?

@@ -71,10 +71,10 @@ Contributors
 @larryxiao
 @rrooding
 @techgaun
+@andrehjr
 @BenJam
 @iurisilvio
 @janhancic
-@andrehjr
 @ma2gedev
 @efexen
 @dougaitken
@@ -129,6 +129,7 @@ Contributors
 @leereilly
 @vyper
 @mattgillooly
+@orendon
 @phlipper
 @pimpin
 @startmyquest
@@ -138,7 +139,6 @@ Contributors
 @ojiry
 @saakshiraut28
 @sambhav2612
-@orendon
 @oalders
 @trubitsyn
 @NARKOZ
@@ -174,7 +174,6 @@ Contributors
 @davidcelis
 @djpowers
 @d2s
-@dgmdan
 @danluu
 @ChristianGaertner
 @icodeforlove
