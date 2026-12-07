@@ -8,20 +8,20 @@ Google Summer of Code
 For some inspiration for your proposals, take a look at our
 Ideas
 page for the year you would like to contribute.
-Start of Season of KDE 2026
-2025-12-15
+Start of Season of KDE 2027
+2026-12-15
 Deadline for the contributors applications
-2026-01-14
+2027-01-14
 Projects announced
-2026-01-21
+2027-01-21
 Start of work
-2026-01-23
+2027-01-23
 End of work
-2026-03-20
+2027-03-20
 Results announced
-2026-03-27
+2027-03-27
 Certificates issued
-2026-05-20
+2027-05-20
 Merchandise and swag sent out by courier
 After the end
 FAQ
